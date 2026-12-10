@@ -1,0 +1,33 @@
+# CineHive ad domains — plain list, one domain per line
+# Source: two live scans of cinehive.watch on 2026-12-10 (14:03 and 14:37 IST)
+# Paste into your blocker app's custom blocklist / denylist.
+# Domains marked "pass 2" appeared in the second scan; "pass 1 only" domains
+# were not seen in pass 2 but rotate back — keep them blocked.
+
+interlinecustomroofingllc.com
+unfortunatelyejectinflected.com
+zoologyfibre.com
+workdeadlinededicate.com
+abadit5rckd.com
+jewrer.abadit5rckd.com
+cardiaccrystaleternity.com
+omg10.com
+livesex.com
+crt.livesex.com
+one-vv5745.com
+digital-network-hub.com
+adplox.com
+moviesapi.club
+
+# Optional (real forex site used as the ad landing page — block only if you never use XM):
+# xm.com
+# www.xm.com
+
+# Do NOT block (needed for the site to work):
+# image.tmdb.org          — all posters/backdrops
+# play.xpass.top          — Server 1 player
+# vidy.st                 — Server 2 player (cleanest, no ads observed in either scan)
+# vidsrc.mov, vidsrc.sh, stellarconductornexus.com — Server 3 player chain
+# www.2embed.cc, vidsrc.buzz — Server 4 player chain (vidsrc.buzz carries ads; use the filter rules, not a domain block)
+# nontongo.win, www.NontonGo.win, vidnest.fun — Server 5 (TV) player chain
+# google.com              — appears only as a popunder fallback; blocking it breaks search
