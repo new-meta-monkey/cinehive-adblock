@@ -34,6 +34,10 @@ https://raw.githubusercontent.com/new-meta-monkey/cinehive-adblock/main/cinehive
 - If an overlay ever slips through, the small **×** at the top-right closes it. Never scan a QR code shown by the player.
 - Ad domains rotate. If ads return, open an issue or check back for an updated list.
 
+## Full scan report
+
+[`cinehive-final-report.md`](cinehive-final-report.md) — the complete URL map, blocker analysis, player-server health, and ad-domain evidence from two live scans on 2026-12-10.
+
 ## License
 
 MIT — share freely.
