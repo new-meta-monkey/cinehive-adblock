@@ -1,0 +1,38 @@
+! Title: CineHive Ad Blocklist
+! Description: Blocks popunder layers, in-player overlay ads (incl. QR ad gates) and ad redirect chains on cinehive.watch and its embed players. Built from live scans on 2026-12-10 (two passes).
+! Version: 2026.12.10.2
+! Expires: 7 days
+! Homepage: https://cinehive.watch/
+
+! --- Popunder "invoke_layer" domains (invisible full-area ad anchors) ---
+||interlinecustomroofingllc.com^
+||unfortunatelyejectinflected.com^
+||zoologyfibre.com^
+||workdeadlinededicate.com^
+
+! --- Ad redirect-chain / popunder destination domains ---
+||abadit5rckd.com^
+||cardiaccrystaleternity.com^
+||omg10.com^
+||livesex.com^
+||one-vv5745.com^
+||digital-network-hub.com^
+||adplox.com^
+
+! --- Dead movie provider (DNS does not resolve; blocking avoids failed loads) ---
+||moviesapi.club^
+
+! --- Catch rotating popunder domains by their URL fingerprint ---
+/sub3=invoke_layer/
+/utm_source=adsterra/
+/adsterra_placement_id=/
+
+! --- Kill the in-player overlay slot (QR gate / fake robot check / bonus modal) ---
+cinehive.watch,play.xpass.top,vidsrc.mov,vidsrc.sh,stellarconductornexus.com,2embed.cc,vidsrc.buzz##iframe[id^="container-"]
+
+! --- Kill the invisible popunder anchors covering pages and players ---
+cinehive.watch,play.xpass.top,vidsrc.mov,vidsrc.sh,stellarconductornexus.com,2embed.cc,vidsrc.buzz##a[id^="lk"][target="_blank"]
+
+! --- Optional: block the forex landing pages the popunders open (uncomment to enable) ---
+! ||xm.com/landing/^
+! ||xm.com/register/^
